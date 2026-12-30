@@ -1,0 +1,15 @@
+metric,raw_count,awarded_clean_count,action_taken
+Total records,18464,17821,643 un-awarded/zero rows moved to excluded CSV (kept in clean_all)
+Literal null / empty values,0,0,0 literal nulls before and after
+Exact duplicate rows,0,0,None detected
+"Duplicate (tender_no, supplier_name)",0,0,None detected
+Agency rows with tab/multi-space,396,0,Fixed GovTech (356) & ACS Independent (40)
+Supplier rows with extra whitespace,5,0,Cleaned & merged SUEZ duplicate
+Unique supplier variants (case/punct),5,0,Resolved via supplier_name_canonical
+Description rows with multi-spaces,670,0,Collapsed & trimmed
+Placeholder 'Unknown' supplier rows,639,0,Moved to excluded CSV; relabeled in clean_all
+Zero-value (awarded_amt == 0) rows,643,0,639 no-award + 4 zero-amount moved to excluded CSV
+Nominal micro-value ($0.01-$10) rows,1771,1771,Retained & flagged (term/framework/rate-card awards)
+Non-standard interface tender_no rows,709,686,Retained & flagged (MHA000/HTX001 interface records)
+"Suspect cap value ($999,999,999)",1,1,Retained & flagged (NEA000ETT23000064)
+Non-ISO date strings (D/M/YYYY),18464,0,Converted to ISO YYYY-MM-DD + Singapore FY

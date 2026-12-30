@@ -1,0 +1,113 @@
+agency,parent_agency_group,awarded_records,unique_tenders,unique_suppliers,nominal_records,substantive_records,total_awarded_sgd,mean_award_sgd,median_award_substantive_sgd,max_award_sgd,share_of_total_pct
+Land Transport Authority,Land Transport Authority,697,557,369,128,569,34823629023.42,49962165.026427545,7215200.0,1098195596.0,28.124
+Housing and Development Board,Housing and Development Board,1244,1107,614,71,1173,33370151555.87,26824880.67192122,343000.0,606000000.0,26.95
+Ministry of Health-Ministry Headquarter,Ministry of Health,438,254,244,121,317,10355648881.65,23643033.97636986,498000.0,1814961863.0,8.363
+Ministry of Home Affairs - Ministry Headquarter 1,Ministry of Home Affairs,660,490,439,27,633,6869231729.19,10407926.86240909,946440.0,895425112.8,5.548
+Public Utilities Board,Public Utilities Board,721,596,357,13,708,5746361920.62,7969988.794202496,1303184.95,205000000.0,4.641
+Ministry of Education,Ministry of Education,664,339,426,76,588,4941603362.78,7442173.739126505,257984.95,314750000.0,3.991
+National Environment Agency,National Environment Agency,439,324,282,0,439,4157427040.15,9470221.048177676,446212.8,999999999.0,3.358
+Jurong Town Corporation,Jurong Town Corporation,473,352,304,144,329,2710763394.43,5731000.833890063,547650.0,617768000.0,2.189
+People's Association,People's Association,765,416,482,3,762,1419777271.91,1855918.0024967322,150925.0,221350000.0,1.147
+Singapore Sports Council (Sport Singapore),Singapore Sports Council (Sport Singapore),250,145,207,47,203,1409105842.14,5636423.36856,190096.0,1019543000.0,1.138
+"Agency for Science, Technology and Research","Agency for Science, Technology and Research",902,690,512,8,894,1389074145.96,1539993.5099334812,313328.5,322635384.2,1.122
+Ministry of Manpower-Ministry Headquarter,Ministry of Manpower,113,71,93,3,110,947228872.9,8382556.397345132,921000.0,215603800.0,0.765
+Singapore Land Authority,Singapore Land Authority,132,87,103,0,132,833509572.4300001,6314466.4578030305,964726.2949999999,303392072.0,0.673
+National Parks Board,National Parks Board,402,232,267,8,394,811720103.58,2019204.2377611941,321901.0,31908866.1,0.656
+Sentosa Development Corporation,Sentosa Development Corporation,199,156,169,58,141,756011035.35,3799050.4288944723,639300.0,326012080.0,0.611
+Civil Aviation Authority of Singapore,Civil Aviation Authority of Singapore,165,138,125,7,158,695237711.52,4213561.888,284699.0,79999746.04,0.561
+Health Promotion Board,Health Promotion Board,348,140,218,158,190,657143883.98,1888344.4941954024,512043.5,63065600.0,0.531
+Science Centre Board,Science Centre Board,101,93,64,0,101,632375597.86,6261144.533267327,291500.0,576298679.6,0.511
+Ministry of Social and Family Development - Ministry Headquarter,Ministry of Social and Family Development,227,167,165,15,212,622271246.14,2741283.0226431717,395820.0,100693068.0,0.503
+Maritime and Port Authority of Singapore,Maritime and Port Authority of Singapore,240,187,175,9,231,559196443.15,2329985.1797916666,268995.0,117923185.0,0.452
+Ministry of National Development-Ministry Headquarter,Ministry of National Development,37,29,34,0,37,532485717.79999995,14391505.886486486,298000.0,304500000.0,0.43
+Monetary Authority of Singapore,Monetary Authority of Singapore,316,233,197,6,310,433305762.69,1371220.7680063292,327714.0,40099033.0,0.35
+National Library Board,National Library Board,240,162,189,4,236,417973233.18,1741555.13825,291745.0,71714458.44,0.338
+Ministry of Finance - Vital,Ministry of Finance,662,49,379,8,654,403583248.16,609642.3688217523,555.5,15410423.0,0.326
+Ministry of Trade & Industry-Ministry Headquarter,Ministry of Trade & Industry,29,18,28,0,29,403005261.31,13896733.14862069,592028.13,363746683.9,0.325
+Singapore Tourism Board,Singapore Tourism Board,322,202,255,10,312,391886093.44,1217037.5572670808,174692.0,62648763.0,0.316
+National Heritage Board,National Heritage Board,124,83,115,48,76,362466102.12,2923113.726774194,489525.015,235660000.0,0.293
+Ministry of Foreign Affairs,Ministry of Foreign Affairs,483,332,332,0,483,348898653.03,722357.4596894409,182490.0,44674668.0,0.282
+Health Sciences Authority,Health Sciences Authority,386,288,183,0,386,321680010.18,833367.9020207254,192613.215,55167540.0,0.26
+Republic Polytechnic,Republic Polytechnic,207,165,173,25,182,295539442.54,1427726.7755555557,196283.5,115722957.0,0.239
+Singapore Food Agency,Singapore Food Agency,269,178,179,0,269,291458034.21,1083487.1160223049,172000.0,30673340.0,0.235
+Government Technology Agency (GovTech),Government Technology Agency (GovTech),343,110,213,230,113,269071630.23,784465.3942565598,583321.77,31500000.0,0.217
+"Ministry of Culture, Community and Youth - National Youth Council","Ministry of Culture, Community and Youth",68,57,57,0,68,264451423.53,3888991.5225,455975.0,46147380.64,0.214
+Ministry of Finance - Singapore Customs,Ministry of Finance,60,55,49,0,60,262821971.69,4380366.194833334,255350.0,96071377.0,0.212
+Urban Redevelopment Authority,Urban Redevelopment Authority,178,138,135,1,177,234239278.6,1315951.0033707866,213303.83,57570000.0,0.189
+Inland Revenue Authority of Singapore,Inland Revenue Authority of Singapore,48,44,40,1,47,226957453.62,4728280.28375,250000.0,179729512.7,0.183
+Judiciary-Supreme Court,Judiciary,39,38,36,0,39,220142359.67000002,5644675.888974359,795709.68,74477724.0,0.178
+Central Provident Fund Board,Central Provident Fund Board,215,133,159,2,213,211774247.21,984996.4986511628,137600.0,21022020.0,0.171
+Ngee Ann Polytechnic,Ngee Ann Polytechnic,282,174,208,6,276,209901584.93,744331.8614539007,125615.76000000001,66949092.0,0.17
+Temasek Polytechnic,Temasek Polytechnic,199,127,155,15,184,196551489.38,987695.9265326633,133793.3,37152823.8,0.159
+SkillsFuture Singapore,SkillsFuture Singapore,186,38,109,1,185,194006267.64999998,1043044.4497311827,15160.0,105616659.1,0.157
+Singapore Polytechnic,Singapore Polytechnic,211,198,151,0,211,181237031.13,858943.2754976304,328656.0,22997214.0,0.146
+Info-communications Media Development Authority,Info,182,74,137,46,136,180135189.13,989753.7864285714,50130.0,78411729.0,0.145
+Institute of Technical Education,Institute of Technical Education,355,203,242,3,352,169009496.77,476083.08949295775,139994.0,22821750.0,0.136
+Building and Construction Authority,Building and Construction Authority,167,108,119,34,133,166782012.89,998694.6879640718,221100.0,20857152.0,0.135
+Ministry of Digital Development and Information,Ministry of Digital Development and Information,530,85,386,225,305,160028542.26,301940.6457735849,40500.0,19328000.0,0.129
+Ministry of Manpower - Foreign Manpower Management Division,Ministry of Manpower,8,8,8,0,8,146555601.57,18319450.19625,4478874.5,98592146.0,0.118
+Prime Minister's Office-Public Service Division,Prime Minister's Office,53,35,45,12,41,130851055.87,2468887.8466037735,246396.0,74740704.0,0.106
+Nanyang Polytechnic,Nanyang Polytechnic,334,117,257,91,243,130353481.91,390279.88595808385,105338.0,27602376.0,0.105
+Defence Science and Technology Agency,Defence Science and Technology Agency,104,40,75,5,99,129750603.76,1247601.9592307692,963449.82,7848888.0,0.105
+Accounting And Corporate Regulatory Authority,Accounting And Corporate Regulatory Authority,11,10,10,0,11,119357439.63,10850676.33,562500.0,108555723.0,0.096
+National Environment Agency - ENV19,National Environment Agency,10,9,10,0,10,115770565.61,11577056.561,2170768.0,54271110.41,0.093
+Home Team Science and Technology Agency,Home Team Science and Technology Agency,95,46,85,0,95,108025735.81,1137113.008526316,252860.0,19577471.0,0.087
+Energy Market Authority of Singapore,Energy Market Authority of Singapore,206,116,118,6,200,100859711.92999999,489610.2520873786,14250.0,16093003.7,0.081
+Ministry of Finance-Ministry Headquarter,Ministry of Finance,23,20,21,0,23,99467922.96000001,4324692.302608696,802240.0,44311000.0,0.08
+Ministry of Home Affairs-Ministry Headquarter,Ministry of Home Affairs,21,8,20,0,21,93354305.28999999,4445443.109047619,5282540.0,10591367.84,0.075
+Prime Minister's Office - Strategy Group,Prime Minister's Office,12,10,12,0,12,86456296.11,7204691.3425,370090.0,38700000.0,0.07
+Ministry of Sustainability and the Environment,Ministry of Sustainability and the Environment,15,14,14,0,15,79169591.83999999,5277972.789333332,1046800.0,36754000.0,0.064
+Ministry of Finance-Accountant-General's Department,Ministry of Finance,23,13,18,3,20,74761317.13,3250492.0491304346,1631000.0,22174525.98,0.06
+Prime Minister's Office-Elections Department,Prime Minister's Office,10,7,9,0,10,73863534.52,7386353.452,2903251.0,49915155.6,0.06
+"Ministry of Culture, Community and Youth - Ministry Headquarter","Ministry of Culture, Community and Youth",70,47,56,3,67,71341268.25,1019160.975,348500.0,15559868.0,0.058
+National Council of Social Service,National Council of Social Service,69,55,60,0,69,69754368.17,1010932.8720289855,334110.0,8583200.0,0.056
+Prime Minister's Office - National Research Foundation,Prime Minister's Office,24,24,21,0,24,66979349.96,2790806.2483333335,976201.0,15000000.0,0.054
+Enterprise Singapore,Enterprise Singapore,105,80,85,4,101,64763808.36,616798.1748571428,299115.0,6708070.24,0.052
+National Arts Council,National Arts Council,81,55,69,0,81,63692135.75,786322.663580247,135503.0,11188000.0,0.051
+Ministry of Defence,Ministry of Defence,74,50,72,0,74,61334292.89,828841.7958108109,245546.135,8308234.67,0.05
+Attorney-General's Chambers,Attorney,43,31,36,12,31,61330849.16,1426298.8176744184,796314.09,12249837.0,0.05
+Ministry of Trade & Industry-Department of Statistics,Ministry of Trade & Industry,17,17,11,0,17,61170550.48,3598267.6752941175,2150700.0,14079913.0,0.049
+Judiciary-State Courts,Judiciary,12,12,10,0,12,59626759.52,4968896.626666667,1891260.0,42591335.17,0.048
+Ministry of Transport - Ministry Headquarter,Ministry of Transport,18,14,17,0,18,58167776.82,3231543.1566666667,312143.0,25323532.0,0.047
+Parliament,Parliament,23,23,20,0,23,51368548.58,2233415.155652174,446560.0,12281931.6,0.041
+Economic Development Board,Economic Development Board,106,64,97,22,84,51363744.8,484563.6301886792,130874.5,9324821.0,0.041
+Ministry of Manpower - Work Pass Division,Ministry of Manpower,10,8,10,0,10,49364136.2,4936413.62,1342907.2,23261221.0,0.04
+Ministry of Law-Ministry Headquarter,Ministry of Law,35,31,30,0,35,38131873.12,1089482.0891428571,299012.0,11036897.0,0.031
+Prime Minister's Office-Corrupt Practices Investigation Bureau,Prime Minister's Office,19,19,18,0,19,35568216.88,1872011.4147368423,409035.0,13071908.0,0.029
+Info-communications Media Development Authority - MDA,Info,77,44,62,16,61,34400331.56,446757.55272727273,66096.0,9897190.0,0.028
+Civil Service College,Civil Service College,88,39,78,2,86,33663286.59,382537.3476136364,10017.5,8143000.0,0.027
+Singapore Examinations and Assessment Board,Singapore Examinations and Assessment Board,21,19,15,0,21,30389883.01,1447137.2861904763,323000.0,13576324.0,0.025
+Majlis Ugama Islam Singapura,Majlis Ugama Islam Singapura,25,19,24,8,17,27609055.77,1104362.2308,715000.0,8338764.0,0.022
+Gambling Regulatory Authority of Singapore (GRA),Gambling Regulatory Authority of Singapore (GRA),27,24,24,4,23,27515161.72,1019080.0637037037,508345.9,7998861.0,0.022
+Hwa Chong Institution,Hwa Chong Institution,21,21,20,0,21,24725814.25,1177419.7261904762,338822.25,10240740.0,0.02
+Singapore Sports Council (Sport Singapore) - SPC,Singapore Sports Council (Sport Singapore),56,43,55,7,49,24158646.689999998,431404.4051785714,211392.0,10149888.0,0.02
+Intellectual Property Office of Singapore,Intellectual Property Office of Singapore,40,20,33,2,38,22544926.15,563623.1537499999,243980.0,3669235.75,0.018
+Council for Estate Agencies,Council for Estate Agencies,29,7,20,0,29,19975560.0,688812.4137931034,105000.0,10134360.0,0.016
+Yellow Ribbon Singapore,Yellow Ribbon Singapore,33,20,23,0,33,19778702.89,599354.633030303,185870.0,4007000.0,0.016
+Workforce Singapore,Workforce Singapore,33,28,28,0,33,18130460.04,549407.88,242825.0,5002691.61,0.015
+Ministry of Manpower-Information Systems & Technology Department,Ministry of Manpower,5,1,5,0,5,14856416.27,2971283.2539999997,1517890.0,8176712.69,0.012
+Ministry of Education - Schools,Ministry of Education,99,59,73,0,99,12757495.35,128863.58939393939,99280.0,735174.0,0.01
+Tote Board,Tote Board,18,16,15,0,18,12751913.52,708439.64,269175.0,3700000.0,0.01
+Anglo-Chinese School (Independent),Anglo,37,32,30,2,35,12227605.61,330475.8272972973,128950.0,1551670.0,0.01
+Raffles Girls' School (Secondary),Raffles Girls' School (Secondary),28,26,22,0,28,11219469.29,400695.33178571425,237247.75,1583035.0,0.009
+Ministry of Manpower - Occupational Safety & Health Division,Ministry of Manpower,2,1,2,0,2,11212992.0,5606496.0,5606496.0,5987520.0,0.009
+Prime Minister's Office-Ministry Headquarter,Prime Minister's Office,27,27,17,0,27,10669920.0,395182.22222222225,135000.0,3108000.0,0.009
+Competition and Consumer Commission of Singapore (CCCS),Competition and Consumer Commission of Singapore (CCCS),33,17,32,2,31,7174530.970000001,217410.02939393942,127615.0,2696970.93,0.006
+"School of Science and Technology, Singapore","School of Science and Technology, Singapore",19,19,15,0,19,6383254.11,335960.742631579,147042.0,1968567.5,0.005
+Istana,Istana,10,10,7,0,10,5863897.62,586389.762,136175.0,3454233.0,0.005
+ISEAS - Yusof Ishak Institute,ISEAS - Yusof Ishak Institute,20,15,16,5,15,4832718.36,241635.918,156992.0,913968.0,0.004
+Assumption Pathway School,Assumption Pathway School,36,13,20,0,36,3566947.8,99081.88333333333,46747.345,789673.0,0.003
+Singapore Chinese Girls' School,Singapore Chinese Girls' School,14,12,12,0,14,3148791.9,224913.70714285714,110370.0,1005000.0,0.003
+Singapore Medical Council,Singapore Medical Council,41,9,17,0,41,2708694.0,66065.70731707317,1850.0,1888000.0,0.002
+Communicable Diseases Agency,Communicable Diseases Agency,4,4,4,0,4,2470994.0,617748.5,360908.0,1748400.0,0.002
+Singapore Nursing Board,Singapore Nursing Board,1,1,1,0,1,2040000.0,2040000.0,2040000.0,2040000.0,0.002
+Methodist Girls' School (Secondary),Methodist Girls' School (Secondary),4,4,4,0,4,2014309.0,503577.25,192952.5,1491604.0,0.002
+Auditor-General's Office,Auditor,4,4,4,0,4,1043678.0,260919.5,297224.0,358150.0,0.001
+Public Transport Council,Public Transport Council,2,2,2,0,2,604900.0,302450.0,302450.0,352200.0,0.0
+Northlight School,Northlight School,3,3,3,0,3,487515.0,162505.0,119430.0,306000.0,0.0
+Prime Minister's Office - Public Sector Science & Technology Policy & Plans Office,Prime Minister's Office,1,1,1,0,1,395000.0,395000.0,395000.0,395000.0,0.0
+Singapore Labour Foundation,Singapore Labour Foundation,3,3,3,0,3,314811.0,104937.0,79856.0,192775.0,0.0
+Prime Minister's Office - National Security Co-ordination Secretariat,Prime Minister's Office,1,1,1,0,1,312075.0,312075.0,312075.0,312075.0,0.0
+Productivity Fund Administration Board,Productivity Fund Administration Board,1,1,1,0,1,258000.0,258000.0,258000.0,258000.0,0.0
+Prime Minister's Office - Smart Nation and Digital Government Office,Prime Minister's Office,2,2,2,0,2,233045.0,116522.5,116522.5,167865.0,0.0
+Professional Engineers Board,Professional Engineers Board,7,1,7,4,3,16954.0,2422.0,3200.0,11550.0,0.0
